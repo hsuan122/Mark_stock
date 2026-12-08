@@ -48,7 +48,7 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-11-30,us,RXO,RXO,star,trigger,29.15,29.57,28.24,6.0,95,skipped,2026-12-01,,,,,,,no_trigger
 2026-11-30,us,LIVN,LIVN,star,trigger,94.61,95.4,90.15,6.0,87,skipped,2026-12-01,,,,,,,dup
 2026-11-30,us,LNG,LNG,star,trigger,311.16,313.13,291.0,6.0,82,open,2026-12-01,314.4241,295.5586,,,1.7515,5,
-2026-12-01,tw,6214.TW,精誠,cheat,trigger,179.5,181.0,167.0,6.0,91,open,2026-12-02,181.181,170.3101,,,-0.6849,5,
+2026-12-01,tw,6214.TW,精誠,cheat,trigger,179.5,181.0,167.0,6.0,91,open,2026-12-02,181.181,170.3101,,,0.419,4,
 2026-12-01,tw,7799.TW,禾榮科,cheat,trigger,428.0,441.5,408.0,6.0,72,skipped,2026-12-02,,,,,,,no_trigger
 2026-11-30,us,INSW,INSW,cheat,trigger,104.39,106.64,96.03,6.0,94,open,2026-12-01,106.8167,100.4077,,,1.5163,5,
 2026-11-30,us,BTSG,BTSG,cheat,trigger,66.22,66.22,61.85,6.0,90,open,2026-12-01,66.2862,62.309,,,2.2798,5,
@@ -64,7 +64,7 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-12-02,us,MAR,MAR,star,trigger,427.16,433.3,408.02,8.0,85,skipped,2026-12-03,,,,,,,no_trigger
 2026-12-02,us,BHC,BHC,star,trigger,8.79,9.04,8.19,8.0,90,skipped,2026-12-03,,,,,,,no_trigger
 2026-12-02,us,ABM,ABM,star,trigger,54.27,55.43,53.36,8.0,82,skipped,2026-12-03,,,,,,,no_trigger
-2026-12-03,tw,2027.TW,大成鋼,cheat,trigger,45.8,46.55,43.1,8.0,80,open,2026-12-04,46.5965,42.8845,,,0.1735,3,
+2026-12-03,tw,2027.TW,大成鋼,cheat,trigger,45.8,46.55,43.1,8.0,80,open,2026-12-04,46.5965,42.8845,,,-1.3287,2,
 2026-12-03,tw,5904.TWO,寶雅,cheat,trigger,70.4,72.0,68.6,8.0,89,skipped,2026-12-04,,,,,,,no_trigger
 2026-12-02,us,ECO,ECO,cheat,trigger,83.7,86.33,78.13,8.0,97,skipped,2026-12-03,,,,,,,no_trigger
 2026-12-02,us,DHT,DHT,cheat,trigger,22.54,22.85,20.9,8.0,93,skipped,2026-12-03,,,,,,,no_trigger
@@ -73,7 +73,7 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-12-03,us,MAR,MAR,star,trigger,424.05,433.3,408.02,8.0,84,skipped,2026-12-04,,,,,,,no_trigger
 2026-12-03,us,ABM,ABM,star,trigger,54.74,55.63,54.0,8.0,81,open,2026-12-04,55.6856,53.73,,,-1.5031,2,
 2026-12-04,tw,2027.TW,大成鋼,cheat,trigger,46.35,46.55,43.1,6.0,81,skipped,2026-12-07,,,,,,,dup
-2026-12-04,tw,2637.TW,慧洋-KY,cheat,trigger,92.2,93.1,87.9,6.0,85,open,2026-12-07,93.1931,87.6015,,,-2.6164,2,
+2026-12-04,tw,2637.TW,慧洋-KY,cheat,trigger,92.2,93.1,87.9,6.0,85,open,2026-12-07,93.1931,87.6015,,,-3.1529,1,
 2026-12-04,tw,5904.TWO,寶雅,cheat,trigger,69.8,72.0,68.6,6.0,90,skipped,2026-12-07,,,,,,,no_trigger
 2026-12-03,us,DHT,DHT,cheat,trigger,21.95,22.85,20.9,8.0,91,skipped,2026-12-04,,,,,,,no_trigger
 2026-12-03,us,RVTY,RVTY,cheat,trigger,155.86,158.22,145.22,8.0,91,skipped,2026-12-04,,,,,,,no_trigger
