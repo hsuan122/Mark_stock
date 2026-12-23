@@ -48,7 +48,7 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-11-30,us,RXO,RXO,star,trigger,29.15,29.57,28.24,6.0,95,skipped,2026-12-01,,,,,,,no_trigger
 2026-11-30,us,LIVN,LIVN,star,trigger,94.61,95.4,90.15,6.0,87,skipped,2026-12-01,,,,,,,dup
 2026-11-30,us,LNG,LNG,star,trigger,311.16,313.13,291.0,6.0,82,open,2026-12-01,314.4241,295.5586,,,0.0722,15,
-2026-12-01,tw,6214.TW,精誠,cheat,trigger,179.5,181.0,167.0,6.0,91,open,2026-12-02,181.181,170.3101,,,17.5289,15,
+2026-12-01,tw,6214.TW,精誠,cheat,trigger,179.5,181.0,167.0,6.0,91,open,2026-12-02,181.181,170.3101,,,29.1195,16,
 2026-12-01,tw,7799.TW,禾榮科,cheat,trigger,428.0,441.5,408.0,6.0,72,skipped,2026-12-02,,,,,,,no_trigger
 2026-11-30,us,INSW,INSW,cheat,trigger,104.39,106.64,96.03,6.0,94,closed,2026-12-01,106.8167,100.4077,2026-12-14,99.5734,-6.9811,10,stop
 2026-11-30,us,BTSG,BTSG,cheat,trigger,66.22,66.22,61.85,6.0,90,open,2026-12-01,66.2862,62.309,,,4.7238,15,
@@ -82,7 +82,7 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-12-04,us,MANH,MANH,star,trigger,257.15,263.47,245.75,6.0,91,skipped,2026-12-07,,,,,,,no_trigger
 2026-12-04,us,PEB,PEB,star,trigger,22.1,22.52,21.09,6.0,92,skipped,2026-12-07,,,,,,,no_trigger
 2026-12-04,us,SIBN,SIBN,star,trigger,25.75,26.19,24.56,6.0,93,skipped,2026-12-07,,,,,,,no_trigger
-2026-12-07,tw,6579.TW,研揚,cheat,trigger,142.5,142.5,129.5,6.0,84,open,2026-12-08,142.6425,134.0839,,,18.2435,11,
+2026-12-07,tw,6579.TW,研揚,cheat,trigger,142.5,142.5,129.5,6.0,84,open,2026-12-08,142.6425,134.0839,,,15.0888,12,
 2026-12-07,tw,2637.TW,慧洋-KY,cheat,trigger,90.8,94.5,87.9,6.0,86,skipped,2026-12-08,,,,,,,no_trigger
 2026-12-07,tw,5904.TWO,寶雅,cheat,trigger,69.3,72.0,68.6,6.0,91,skipped,2026-12-08,,,,,,,no_trigger
 2026-12-04,us,INSW,INSW,cheat,trigger,105.8,108.39,98.44,6.0,92,skipped,2026-12-07,,,,,,,dup
@@ -105,7 +105,7 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-12-08,us,KIDS,KIDS,star,trigger,33.535,34.855,32.645,6.0,96,skipped,2026-12-09,,,,,,,no_trigger
 2026-12-08,us,RVTY,RVTY,star,trigger,155.06,158.22,152.05,6.0,92,skipped,2026-12-09,,,,,,,no_trigger
 2026-12-09,tw,4961.TW,天鈺,cheat,trigger,179.0,184.0,168.5,6.0,88,closed,2026-12-10,184.184,173.133,2026-12-15,173.133,-6.585,4,stop
-2026-12-09,tw,2006.TW,東和鋼鐵,cheat,trigger,85.6,86.3,81.1,6.0,87,open,2026-12-10,86.3863,81.2031,,,2.0933,9,
+2026-12-09,tw,2006.TW,東和鋼鐵,cheat,trigger,85.6,86.3,81.1,6.0,87,open,2026-12-10,86.3863,81.2031,,,3.0194,10,
 2026-12-09,tw,6491.TW,晶碩,cheat,trigger,380.5,385.0,351.0,6.0,87,closed,2026-12-10,385.385,362.2619,2026-12-15,362.2619,-6.585,4,stop
 2026-12-09,us,RXO,RXO,star,trigger,29.52,29.75,29.025,6.0,95,skipped,2026-12-10,,,,,,,no_trigger
 2026-12-09,us,PEB,PEB,star,trigger,21.9,22.6,21.4,6.0,92,skipped,2026-12-10,,,,,,,no_trigger
@@ -150,7 +150,7 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-12-15,tw,2855.TW,統一證,cheat,trigger,47.35,49.25,45.4,6.0,95,skipped,2026-12-16,,,,,,,no_trigger
 2026-12-15,tw,2033.TW,佳大,cheat,trigger,71.6,72.1,65.3,6.0,99,skipped,2026-12-16,,,,,,,no_trigger
 2026-12-15,tw,2851.TW,中再保,cheat,trigger,43.2,44.65,41.3,6.0,94,closed,2026-12-16,44.6946,42.013,2026-12-21,42.013,-6.585,4,stop
-2026-12-16,tw,2855.TW,統一證,cheat,trigger,47.5,49.25,45.4,6.0,93,open,2026-12-17,49.2992,46.3413,,,-3.4233,4,
+2026-12-16,tw,2855.TW,統一證,cheat,trigger,47.5,49.25,45.4,6.0,93,open,2026-12-17,49.2992,46.3413,,,-4.7418,5,
 2026-12-16,tw,6579.TW,研揚,cheat,trigger,148.0,151.0,136.5,6.0,87,skipped,2026-12-17,,,,,,,dup
 2026-12-16,tw,2069.TW,運錩,cheat,trigger,23.45,24.2,22.0,6.0,90,skipped,2026-12-17,,,,,,,no_trigger
 2026-12-17,tw,2637.TW,慧洋-KY,cheat,trigger,89.0,92.1,83.0,6.0,87,skipped,2026-12-18,,,,,,,no_trigger
@@ -159,7 +159,7 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-12-16,us,RVTY,RVTY,cheat,trigger,156.16,158.22,144.49,6.0,92,open,2026-12-17,159.139,149.5906,,,-0.6706,3,
 2026-12-18,tw,2412.TW,中華電,star,trigger,172.5,174.5,167.5,6.0,92,skipped,2026-12-21,,,,,,,no_trigger
 2026-12-17,us,EXPD,EXPD,star,trigger,199.37,209.38,193.08,6.0,83,skipped,2026-12-18,,,,,,,no_trigger
-2026-12-18,tw,2603.TW,長榮,cheat,trigger,251.5,255.0,233.0,6.0,91,open,2026-12-21,255.255,239.9397,,,1.078,2,
+2026-12-18,tw,2603.TW,長榮,cheat,trigger,251.5,255.0,233.0,6.0,91,open,2026-12-21,255.255,239.9397,,,-0.0973,3,
 2026-12-18,tw,6491.TW,晶碩,cheat,trigger,373.0,387.5,351.0,6.0,88,skipped,2026-12-21,,,,,,,no_trigger
 2026-12-17,us,DCTH,DCTH,cheat,trigger,21.15,21.28,19.2,6.0,98,skipped,2026-12-18,,,,,,,no_trigger
 2026-12-17,us,CXW,CXW,cheat,trigger,32.04,33.1,30.2,6.0,89,skipped,2026-12-18,,,,,,,no_trigger
@@ -171,10 +171,14 @@ date,mkt,sym,name,kind,mode,close,pivot,danger_low,cap,rs,status,entry_date,entr
 2026-12-18,us,CRL,CRL,cheat,trigger,345.66,350.66,317.78,6.0,97,open,2026-12-21,351.0107,329.95,,,-0.468,1,
 2026-12-18,us,BJRI,BJRI,cheat,trigger,65.08,67.69,60.93,6.0,92,skipped,2026-12-21,,,,,,,no_trigger
 2026-12-18,us,RVTY,RVTY,cheat,trigger,158.05,160.0,144.49,6.0,95,skipped,2026-12-21,,,,,,,dup
-2026-12-22,tw,2412.TW,中華電,star,trigger,172.5,174.5,169.0,6.0,91,pending,,,,,,,,
-2026-12-22,tw,6491.TW,晶碩,cheat,trigger,374.5,387.5,351.0,6.0,87,pending,,,,,,,,
-2026-12-22,tw,3023.TW,信邦,cheat,open,303.0,293.5,268.5,6.0,82,pending,,,,,,,,
-2026-12-22,tw,2637.TW,慧洋-KY,cheat,trigger,89.5,92.2,83.0,6.0,84,pending,,,,,,,,
+2026-12-22,tw,2412.TW,中華電,star,trigger,172.5,174.5,169.0,6.0,91,skipped,2026-12-23,,,,,,,no_trigger
+2026-12-22,tw,6491.TW,晶碩,cheat,trigger,374.5,387.5,351.0,6.0,87,skipped,2026-12-23,,,,,,,no_trigger
+2026-12-22,tw,3023.TW,信邦,cheat,open,303.0,293.5,268.5,6.0,82,open,2026-12-23,302.0,283.88,,,3.7196,1,
+2026-12-22,tw,2637.TW,慧洋-KY,cheat,trigger,89.5,92.2,83.0,6.0,84,skipped,2026-12-23,,,,,,,no_trigger
 2026-12-21,us,CRL,CRL,cheat,trigger,350.07,350.66,317.78,6.0,97,pending,,,,,,,,
 2026-12-21,us,BJRI,BJRI,cheat,trigger,65.82,67.69,60.93,6.0,93,pending,,,,,,,,
 2026-12-21,us,RVTY,RVTY,cheat,trigger,158.39,160.17,144.49,6.0,95,pending,,,,,,,,
+2026-12-23,tw,2412.TW,中華電,star,trigger,169.5,174.5,169.0,6.0,91,pending,,,,,,,,
+2026-12-23,tw,6491.TW,晶碩,cheat,trigger,380.5,387.5,351.0,6.0,88,pending,,,,,,,,
+2026-12-23,tw,2030.TW,彰源,cheat,trigger,24.5,25.5,23.1,6.0,92,pending,,,,,,,,
+2026-12-23,tw,2851.TW,中再保,cheat,trigger,44.0,45.8,41.3,6.0,91,pending,,,,,,,,
